@@ -1,0 +1,29 @@
+{
+  "name": "bi_cli",
+  "version": "1.0.0",
+  "description": "A simple cli tool using node js.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/b-kolani/mycli.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/b-kolani/mycli/issues"
+  },
+  "homepage": "https://github.com/b-kolani/mycli#readme",
+  "bin": {
+    "bi_cli": "index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "inquirer": "^13.2.0"
+  }
+}
